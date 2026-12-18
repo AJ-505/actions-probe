@@ -66,6 +66,26 @@ jobs:
           if [ -f dist/freecode.exe ]; then binary=dist/freecode.exe; fi
           "$binary" --help
 
+      - name: Smoke test the bin launcher
+        run: node bin/freecode.mjs --help
+
+      - name: Cross-compile every target
+        if: runner.os == 'Linux'
+        run: |
+          pnpm build:win
+          pnpm build:win:arm
+          pnpm build:mac
+          pnpm build:mac:arm
+          pnpm build:linux
+          pnpm build:linux:arm
+          file dist/freecode.exe dist/freecode-windows-arm64.exe dist/freecode-darwin-x64 dist/freecode-darwin-arm64 dist/freecode-linux-x64 dist/freecode-linux-arm64
+          file -b dist/freecode.exe | grep -q 'PE32'
+          file -b dist/freecode-windows-arm64.exe | grep -q 'PE32'
+          file -b dist/freecode-darwin-x64 | grep -q 'Mach-O'
+          file -b dist/freecode-darwin-arm64 | grep -q 'Mach-O'
+          file -b dist/freecode-linux-x64 | grep -q 'ELF'
+          file -b dist/freecode-linux-arm64 | grep -q 'ELF'
+
       - name: Startup tests
         if: runner.os != 'Windows'
         run: pnpm test:startup
