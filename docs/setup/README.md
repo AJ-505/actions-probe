@@ -12,6 +12,8 @@ pnpm build
 install -m 755 dist/freecode ~/.local/bin/freecode
 ```
 
+On Windows, copy `dist\freecode.exe` to `%USERPROFILE%\.local\bin\freecode.exe`, then add that folder to `Path`.
+
 The binary is self-contained. It includes the lane catalog, model catalog, scoring config, and interactive TUI.
 
 Check the install:
@@ -128,11 +130,11 @@ The wizard installs the free CLI agents that power the other lanes:
 - Grok Build (`grok`) for Grok 4.7.
 - GitHub Copilot CLI (`copilot`) for Copilot Free.
 
-For each tool, setup checks PATH and `~/.local/bin`. If it is missing, setup offers to run the official installer. `--yes` installs missing agents without questions. Each agent uses its own sign-in: run `agy`, `grok`, or `copilot` once after install. Use `freecode setup agents` to run this step alone, or `freecode setup grok`, `setup antigravity`, and `setup copilot` for one tool.
+For each tool, setup checks PATH and `~/.local/bin`. If it is missing, setup offers to run the official installer. On Windows it uses the PowerShell or winget plan shown by `freecode setup acp`. `--yes` installs missing agents without questions. Each agent uses its own sign-in: run `agy`, `grok`, or `copilot` once after install. Use `freecode setup agents` to run this step alone, or `freecode setup grok`, `setup antigravity`, and `setup copilot` for one tool.
 
 ### Step 4: Shell alias
 
-Setup writes a managed block to `~/.bashrc` and `~/.zshrc`:
+Setup writes a managed block to `~/.bashrc` and `~/.zshrc` on Linux and macOS:
 
 ```bash
 # >>> freecode >>>
@@ -141,7 +143,16 @@ alias fcode='freecode'
 # <<< freecode <<<
 ```
 
-`fcode` opens freecode. Existing files are backed up once as `.bashrc.bak-freecode` and `.zshrc.bak-freecode`. The block is updated in place on later runs. Use `freecode setup shell` to run this step alone. Open a new shell or source the file after setup.
+On Windows it writes the PowerShell form to the PowerShell profile files:
+
+```powershell
+# >>> freecode >>>
+$env:Path = "$HOME/.local/bin;$HOME/.opencode/bin;$env:Path"
+Set-Alias fcode freecode
+# <<< freecode <<<
+```
+
+`fcode` opens freecode. Existing files are backed up once as `.bak-freecode`. The block is updated in place on later runs. Use `freecode setup shell` to run this step alone. Open a new shell or source the file after setup.
 
 ### Step 5: Check
 
@@ -186,7 +197,7 @@ Notes:
 
 ## 5. Store and settings
 
-Create `~/.config/freecode/settings.json` when you want to change policy:
+Create `~/.config/freecode/settings.json` when you want to change policy. macOS uses `~/Library/Application Support/freecode`, and Windows uses `%APPDATA%\freecode` for config and `%LOCALAPPDATA%\freecode` for data. An explicit `XDG_CONFIG_HOME` or `XDG_DATA_HOME` wins on every platform.
 
 ```json
 {
@@ -393,8 +404,10 @@ freecode keeps no provider keys of its own. To undo each part:
 3. Remove cached names: `rm ~/.local/share/freecode/opencode-credentials.txt`.
 4. Remove freecode state: `rm -rf ~/.local/share/freecode`.
 5. Remove models and settings: `rm -rf ~/.config/freecode`.
-6. Remove the `# >>> freecode >>>` block from `~/.bashrc` and `~/.zshrc`, or restore their `.bak-freecode` backups.
+6. Remove the `# >>> freecode >>>` block from `~/.bashrc` and `~/.zshrc`, or from the PowerShell profile files on Windows, or restore their `.bak-freecode` backups.
 7. Uninstall OpenCode with `opencode uninstall` when you do not want it.
+
+The paths above are the Linux defaults. On macOS the config and data live in `~/Library/Application Support/freecode`. On Windows the config is in `%APPDATA%\freecode` and the data is in `%LOCALAPPDATA%\freecode`.
 
 ## 12. Troubleshooting
 
