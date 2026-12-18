@@ -109,10 +109,7 @@ export const killTree = (
   }
 };
 
-export const runProcess = (
-  spec: ProcessSpec,
-  options: ProcessOptions = {},
-): Promise<ProcessEnd> =>
+export const runProcess = (spec: ProcessSpec, options: ProcessOptions = {}): Promise<ProcessEnd> =>
   new Promise((resolve) => {
     if (spec.signal.aborted) {
       resolve({ code: null, spawnError: null, timedOut: false, aborted: true, stderrTail: '' });

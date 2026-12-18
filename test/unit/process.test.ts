@@ -55,10 +55,10 @@ test('buildEnv defaults to Path on Windows when no path key exists', () => {
 });
 
 test('buildEnv keeps POSIX PATH behavior unchanged', () => {
-  assert.deepEqual(
-    buildEnv({ PATH: '/old', HOME: '/home/user' }, '/agent', undefined, 'linux'),
-    { HOME: '/home/user', PATH: '/agent' },
-  );
+  assert.deepEqual(buildEnv({ PATH: '/old', HOME: '/home/user' }, '/agent', undefined, 'linux'), {
+    HOME: '/home/user',
+    PATH: '/agent',
+  });
   assert.deepEqual(
     buildEnv({ PATH: '/old', HOME: '/home/user' }, '/agent', { PATH: '/override' }, 'linux'),
     { HOME: '/home/user', PATH: '/override' },

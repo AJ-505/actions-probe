@@ -176,8 +176,7 @@ export const refreshLaunch = (
   };
 };
 
-const spawnDetached: RefreshSpawn = (command, args, options) =>
-  spawn(command, [...args], options);
+const spawnDetached: RefreshSpawn = (command, args, options) => spawn(command, [...args], options);
 
 export const refreshCredentialsLater = (
   path: string,

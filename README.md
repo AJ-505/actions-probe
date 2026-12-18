@@ -52,14 +52,14 @@ Add `%USERPROFILE%\.local\bin` to your `Path` if it is not there yet. Windows re
 
 ### Cross-compile
 
-| Script                 | Target                | Output                                   |
-| ---------------------- | --------------------- | ---------------------------------------- |
-| `pnpm build:win`       | Windows x64           | `dist/freecode.exe`                      |
-| `pnpm build:win:arm`   | Windows arm64         | `dist/freecode-windows-arm64.exe`        |
-| `pnpm build:mac`       | macOS Intel x64       | `dist/freecode-darwin-x64`               |
-| `pnpm build:mac:arm`   | macOS Apple silicon   | `dist/freecode-darwin-arm64`             |
-| `pnpm build:linux`     | Linux x64             | `dist/freecode-linux-x64`                |
-| `pnpm build:linux:arm` | Linux arm64           | `dist/freecode-linux-arm64`              |
+| Script                 | Target              | Output                            |
+| ---------------------- | ------------------- | --------------------------------- |
+| `pnpm build:win`       | Windows x64         | `dist/freecode.exe`               |
+| `pnpm build:win:arm`   | Windows arm64       | `dist/freecode-windows-arm64.exe` |
+| `pnpm build:mac`       | macOS Intel x64     | `dist/freecode-darwin-x64`        |
+| `pnpm build:mac:arm`   | macOS Apple silicon | `dist/freecode-darwin-arm64`      |
+| `pnpm build:linux`     | Linux x64           | `dist/freecode-linux-x64`         |
+| `pnpm build:linux:arm` | Linux arm64         | `dist/freecode-linux-arm64`       |
 
 Run `pnpm build` on the host to build `dist/freecode` or `dist/freecode.exe`, then run `pnpm link --global` to install the `freecode` launcher. The launcher starts the host binary and needs Node. The direct binary install above does not need Node.
 
