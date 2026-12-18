@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const target = join(root, 'dist', process.platform === 'win32' ? 'freecode.exe' : 'freecode');
-const child = spawn(target, process.argv.slice(2), { stdio: 'inherit' });
+const child = spawn(target, process.argv.slice(2), { stdio: 'inherit', windowsHide: true });
 
 const forward = (signal) => {
   child.kill(signal);

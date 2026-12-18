@@ -3,7 +3,7 @@ import { at, isRecord, listAt, numberAt, textAt } from '../core/pick.ts';
 import { parseJson } from '../core/schema.ts';
 import { endFailure } from './end.ts';
 import { classify, type Failure } from './failure.ts';
-import { runProcess } from './process.ts';
+import { killTree, runProcess } from './process.ts';
 import { absorb, emptyTally, type DriverEvent, type Turn, type TurnInput } from './types.ts';
 
 export type AcpMessage =
@@ -185,7 +185,7 @@ export const runAcp = async (
     onLine,
     onStart: (spawned) => {
       child = spawned;
-      void conversation().then(() => spawned.kill('SIGTERM'));
+      void conversation().then(() => killTree(spawned, 'SIGTERM'));
     },
   });
   const settled = finished ? { ...end, code: 0, timedOut: false } : end;

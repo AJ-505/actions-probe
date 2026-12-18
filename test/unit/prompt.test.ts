@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import { chmodSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { delimiter, join } from 'node:path';
+import { join } from 'node:path';
 import { after, test } from 'node:test';
 import {
   browserCommand,
@@ -9,9 +9,23 @@ import {
   readClipboard,
   secretStep,
 } from '../../src/cli/prompt.ts';
+import { activateFakeCommand, writeFakeCommand } from './fake-command.ts';
 
 const root = mkdtempSync(join(tmpdir(), 'freecode-prompt-'));
 after(() => rmSync(root, { recursive: true, force: true }));
+
+const WINDOWS_FAKE = [
+  "const fs = require('node:fs');",
+  "fs.writeSync(1, 'copied-key\\n');",
+  'process.exit(0);',
+].join('\n');
+
+const pbpaste = writeFakeCommand(
+  join(root, 'clip-bin'),
+  'pbpaste',
+  '#!/bin/sh\nprintf "copied-key\\n"\n',
+  WINDOWS_FAKE,
+);
 
 test('secretStep accepts both backspace codes and cancels on Ctrl+C', () => {
   assert.deepEqual(secretStep('abc', '\b'), { kind: 'backspace', value: 'ab', echo: true });
@@ -36,17 +50,10 @@ test('clipboard readers and browser commands are selected per platform', () => {
 });
 
 test('readClipboard returns trimmed output from the platform reader', () => {
-  const bin = join(root, 'clip-bin');
-  mkdirSync(bin, { recursive: true });
-  const pbpaste = join(bin, 'pbpaste');
-  writeFileSync(pbpaste, '#!/bin/sh\nprintf "copied-key\\n"\n');
-  chmodSync(pbpaste, 0o755);
-  const previous = process.env.PATH;
-  process.env.PATH = `${bin}${delimiter}${previous ?? ''}`;
+  const restore = activateFakeCommand(pbpaste);
   try {
     assert.equal(readClipboard('darwin'), 'copied-key');
   } finally {
-    if (previous === undefined) delete process.env.PATH;
-    else process.env.PATH = previous;
+    restore();
   }
 });

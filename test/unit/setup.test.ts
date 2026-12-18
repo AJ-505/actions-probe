@@ -305,7 +305,7 @@ test('shell alias block is idempotent, preserves user text, and backs up rc file
   mkdirSync(home, { recursive: true });
   writeFileSync(bashrc, 'export EDITOR=nvim');
   writeFileSync(zshrc, '# my zsh\n');
-  const first = ensureShellAliases(env);
+  const first = ensureShellAliases(env, 'linux');
   assert.ok(first.ok);
   if (!first.ok) return;
   assert.equal(first.value.length, 2);
@@ -316,7 +316,7 @@ test('shell alias block is idempotent, preserves user text, and backs up rc file
   assert.ok(bash.includes('$HOME/.local/bin'));
   assert.equal(readFileSync(`${bashrc}.bak-freecode`, 'utf8'), 'export EDITOR=nvim');
   assert.equal(readFileSync(zshrc, 'utf8'), `# my zsh\n${SHELL_BLOCK}\n`);
-  const second = ensureShellAliases(env);
+  const second = ensureShellAliases(env, 'linux');
   assert.ok(second.ok);
   if (!second.ok) return;
   assert.ok(second.value.every((entry) => !entry.changed));
@@ -325,7 +325,7 @@ test('shell alias block is idempotent, preserves user text, and backs up rc file
 
 test('applyShellBlock updates an old managed block in place', () => {
   const old = `line one\n${SHELL_BEGIN}\nalias old='old'\n# <<< freecode <<<\nline two\n`;
-  const applied = applyShellBlock(old);
+  const applied = applyShellBlock(old, 'linux');
   assert.equal(applied.changed, true);
   assert.ok(applied.text.includes(SHELL_BLOCK));
   assert.ok(!applied.text.includes("alias old='old'"));

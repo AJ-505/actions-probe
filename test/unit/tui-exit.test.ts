@@ -278,11 +278,20 @@ const assertCleanExit = (scenario: Scenario): void => {
   assert.ok(scenario.statuses.includes('stopped'), scenario.statuses.join(','));
 };
 
-test('Ctrl+D during a running turn waits for the turn and exits cleanly', () => {
-  assertCleanExit(runScenario('ctrl-d'));
-});
+const PTY_SKIP =
+  process.platform === 'win32'
+    ? 'requires a POSIX pty, Python pty/termios modules, and POSIX signals'
+    : false;
 
-test('dragging over the terminal copies the selected text', () => {
+test(
+  'Ctrl+D during a running turn waits for the turn and exits cleanly',
+  { skip: PTY_SKIP },
+  () => {
+    assertCleanExit(runScenario('ctrl-d'));
+  },
+);
+
+test('dragging over the terminal copies the selected text', { skip: PTY_SKIP }, () => {
   const scenario = runScenario('mouse');
   assertCleanExit(scenario);
   assert.match(scenario.result.copied, /Started the turn\./u);
@@ -290,7 +299,11 @@ test('dragging over the terminal copies the selected text', () => {
 });
 
 for (const signal of ['sigterm', 'sighup', 'sigint'] as const) {
-  test(`SIG${signal.slice(3).toUpperCase()} during a running turn cleans up and exits cleanly`, () => {
-    assertCleanExit(runScenario(signal));
-  });
+  test(
+    `SIG${signal.slice(3).toUpperCase()} during a running turn cleans up and exits cleanly`,
+    { skip: PTY_SKIP },
+    () => {
+      assertCleanExit(runScenario(signal));
+    },
+  );
 }

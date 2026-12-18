@@ -207,7 +207,7 @@ test('refreshLaunch quotes PowerShell paths and keeps the POSIX script', () => {
   const script = win.args.at(-1) ?? '';
   assert.ok(script.includes("o''brien"));
   assert.ok(script.includes("'C:\\Tools\\opencode.exe'"));
-  assert.ok(script.includes(`'${winPath}.tmp'`));
+  assert.ok(script.includes(`'${winPath.replaceAll("'", "''")}.tmp'`));
   assert.equal(win.options.windowsHide, true);
   const posix = refreshLaunch(winPath, 'opencode', 'linux');
   assert.equal(posix.command, 'sh');
