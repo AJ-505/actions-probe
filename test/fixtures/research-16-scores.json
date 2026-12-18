@@ -1,0 +1,951 @@
+{
+  "source": "catalog/models.json calibration 2026-12-17",
+  "rows": [
+    {
+      "id": "claude-sonnet-5.5",
+      "score": 81.5,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 81.9,
+        "B": 89.3,
+        "C": 68.8,
+        "D": 78,
+        "E": 88.1
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 81.5
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "score": 70.6,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 76.2,
+        "B": 80,
+        "C": 50,
+        "D": 76,
+        "E": 51.7
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 0.35,
+      "routable": 24.7
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "score": 68.7,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 68,
+        "B": 75.9,
+        "C": 56.3,
+        "D": 68,
+        "E": 76.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 68.7
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "score": 63.5,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 54.4,
+        "B": 52.4,
+        "C": 89.6,
+        "D": 70,
+        "E": 73.5
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 63.5
+    },
+    {
+      "id": "muse-ember-1.1",
+      "score": 61,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 61.5,
+        "B": 69.8,
+        "C": 43.8,
+        "D": 60,
+        "E": 68.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 61
+    },
+    {
+      "id": "glm-5.4",
+      "score": 55.5,
+      "n": 3,
+      "confidence": "med",
+      "blocks": {
+        "A": 57.6,
+        "B": 62.8,
+        "C": 50,
+        "D": 57,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 55.5
+    },
+    {
+      "id": "grok-4.7",
+      "score": 53.6,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 49.9,
+        "B": 47.2,
+        "C": 50,
+        "D": 54,
+        "E": 85.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 53.6
+    },
+    {
+      "id": "step-5-preview",
+      "score": 52,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 51.7,
+        "B": 58.1,
+        "C": 50,
+        "D": 58,
+        "E": 35.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 52
+    },
+    {
+      "id": "grok-4.6",
+      "score": 50,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 45.1,
+        "B": 32.8,
+        "C": 50,
+        "D": 60,
+        "E": 89.5
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 0.85,
+      "routable": 42.5
+    },
+    {
+      "id": "glm-5.3-flash",
+      "score": 49.6,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 40.6,
+        "B": 41.6,
+        "C": 81.3,
+        "D": 66,
+        "E": 29.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 49.6
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "score": 48.1,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 45.1,
+        "B": 32.4,
+        "C": 50,
+        "D": 48,
+        "E": 88.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 48.1
+    },
+    {
+      "id": "inkling-2-small",
+      "score": 47.8,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 42.2,
+        "B": 35.8,
+        "C": 50,
+        "D": 62,
+        "E": 70.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 47.8
+    },
+    {
+      "id": "glm-5.3",
+      "score": 46.5,
+      "n": 3,
+      "confidence": "med",
+      "blocks": {
+        "A": 45,
+        "B": 44,
+        "C": 50,
+        "D": 56,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 46.5
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "score": 44.5,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 41.1,
+        "B": 39.4,
+        "C": 50,
+        "D": 50,
+        "E": 51.7
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 44.5
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "score": 44.2,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 38.1,
+        "B": 31.9,
+        "C": 50,
+        "D": 67,
+        "E": 50.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 0.94,
+      "routable": 41.6
+    },
+    {
+      "id": "qwen3.8-flash-next",
+      "score": 44.2,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 42.7,
+        "B": 45.3,
+        "C": 50,
+        "D": 68,
+        "E": 4.1
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 0.94,
+      "routable": 41.6
+    },
+    {
+      "id": "mistral-large-4",
+      "score": 41.3,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 35.9,
+        "B": 33.4,
+        "C": 50,
+        "D": 58,
+        "E": 41.1
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 41.3
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "score": 40.7,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 42,
+        "B": 40.1,
+        "C": 18.8,
+        "D": 54,
+        "E": 49.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 40.7
+    },
+    {
+      "id": "hy4-flash",
+      "score": 39.9,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 33.4,
+        "B": 33,
+        "C": 31.3,
+        "D": 76,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 39.9
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "score": 37.2,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 34.7,
+        "B": 27.8,
+        "C": 50,
+        "D": 25,
+        "E": 64.8
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 0.94,
+      "routable": 34.9
+    },
+    {
+      "id": "mai-code-2.1",
+      "score": 33.2,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 78,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.8,
+      "routable": 26.6
+    },
+    {
+      "id": "subq-savant-1.4",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 0.7,
+      "routable": 21.6
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 0.8,
+      "routable": 24.7
+    },
+    {
+      "id": "glm-4.5-flash",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 30.9
+    },
+    {
+      "id": "nemotron-3-nano-omni",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 30.9
+    },
+    {
+      "id": "toolcall-scaledown",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 30.9
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "score": 30.9,
+      "n": 0,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 30.9
+    },
+    {
+      "id": "glm-4.7-flash",
+      "score": 30.5,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 60,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 30.5
+    },
+    {
+      "id": "big-pickle",
+      "score": 30.5,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 60,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.7,
+      "routable": 21.3
+    },
+    {
+      "id": "tidepool-alpha",
+      "score": 29.7,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 55,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.7,
+      "routable": 20.8
+    },
+    {
+      "id": "iceman",
+      "score": 29.7,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 55,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.7,
+      "routable": 20.8
+    },
+    {
+      "id": "claude-sonnet-4.5",
+      "score": 29.7,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 55,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 29.7
+    },
+    {
+      "id": "flint-1.1",
+      "score": 29,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 50,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.8,
+      "routable": 23.2
+    },
+    {
+      "id": "devstral-2",
+      "score": 29,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 50,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 0.8,
+      "routable": 23.2
+    },
+    {
+      "id": "qwen3.8-27b",
+      "score": 28.9,
+      "n": 3,
+      "confidence": "med",
+      "blocks": {
+        "A": 16.5,
+        "B": 8.2,
+        "C": 50,
+        "D": 62,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 28.9
+    },
+    {
+      "id": "lfm3-1.7b",
+      "score": 28.2,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 4.9,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 28.2
+    },
+    {
+      "id": "gpt-oss-20b",
+      "score": 27.2,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 11.6,
+        "B": 27.7,
+        "C": 50,
+        "D": 38,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 27.2
+    },
+    {
+      "id": "gemma-4-31b",
+      "score": 27.1,
+      "n": 1,
+      "confidence": "low",
+      "blocks": {
+        "A": 2.3,
+        "B": 27.7,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 27.1
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "score": 25.6,
+      "n": 2,
+      "confidence": "low",
+      "blocks": {
+        "A": 8.8,
+        "B": 6.8,
+        "C": 50,
+        "D": 62.5,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 25.6
+    },
+    {
+      "id": "nemotron-3.5-super-vl",
+      "score": 23.2,
+      "n": 4,
+      "confidence": "high",
+      "blocks": {
+        "A": 11.6,
+        "B": 6.2,
+        "C": 50,
+        "D": 46,
+        "E": 29.6
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 23.2
+    },
+    {
+      "id": "nemotron-3.5-lightning",
+      "score": 19.1,
+      "n": 3,
+      "confidence": "med",
+      "blocks": {
+        "A": 1.4,
+        "B": 0.4,
+        "C": 50,
+        "D": 48,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 19.1
+    },
+    {
+      "id": "gpt-oss-120b",
+      "score": 17.2,
+      "n": 3,
+      "confidence": "med",
+      "blocks": {
+        "A": 0.4,
+        "B": 0,
+        "C": 50,
+        "D": 38,
+        "E": 38.2
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": true,
+        "D": false,
+        "E": true
+      },
+      "gate": 1,
+      "routable": 17.2
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "score": 11.1,
+      "n": 5,
+      "confidence": "high",
+      "blocks": {
+        "A": 8.2,
+        "B": 1.5,
+        "C": 10.4,
+        "D": 38,
+        "E": 2.5
+      },
+      "imputed": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "gate": 1,
+      "routable": 11.1
+    }
+  ]
+}

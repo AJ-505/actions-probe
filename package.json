@@ -1,0 +1,39 @@
+{
+  "name": "freecode",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One CLI that keeps you coding all day on free AI tools, routed by a scoring engine.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "bin": {
+    "freecode": "./bin/freecode.mjs"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint && node scripts/guard.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/unit/**/*.test.ts\"",
+    "build": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --outfile dist/freecode",
+    "build:win": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-windows-x64 --outfile dist/freecode.exe",
+    "build:win:arm": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-windows-arm64 --outfile dist/freecode-windows-arm64.exe",
+    "build:mac": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-darwin-x64 --outfile dist/freecode-darwin-x64",
+    "build:mac:arm": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-darwin-arm64 --outfile dist/freecode-darwin-arm64",
+    "build:linux": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-linux-x64 --outfile dist/freecode-linux-x64",
+    "build:linux:arm": "bun build src/cli/main.ts --compile --minify --bytecode --no-compile-autoload-dotenv --no-compile-autoload-bunfig --target=bun-linux-arm64 --outfile dist/freecode-linux-arm64",
+    "test:startup": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/startup/**/*.test.ts\"",
+    "gates": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build && pnpm test:startup",
+    "scores:generate": "node --disable-warning=ExperimentalWarning scripts/generate-builtin-scores.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "fast-check": "^4.3.0",
+    "oxlint": "^1.25.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  }
+}

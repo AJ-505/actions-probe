@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "A",
+      "label": "Agentic coding benchmarks",
+      "weight": 0.4,
+      "prior": 11.6,
+      "why": "Closest public measure of an agent finishing real coding work. Missing data counts against the model.",
+      "parts": [
+        {
+          "metric": "arenaCoding",
+          "weight": 0.35,
+          "transform": { "kind": "anchor", "lo": 800, "hi": 1457 }
+        },
+        {
+          "metric": "terminalBench",
+          "weight": 0.2,
+          "transform": { "kind": "anchor", "lo": 0, "hi": 68.2 }
+        },
+        {
+          "metric": "frontierCode",
+          "weight": 0.2,
+          "transform": { "kind": "anchor", "lo": 0, "hi": 49.1 }
+        },
+        {
+          "metric": "kiloBench",
+          "weight": 0.1,
+          "transform": { "kind": "anchor", "lo": 15, "hi": 79.3 }
+        },
+        {
+          "metric": "intelligenceIndex",
+          "weight": 0.15,
+          "transform": { "kind": "anchor", "lo": 3, "hi": 64.8 }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "AA coding index",
+      "weight": 0.2,
+      "prior": 27.7,
+      "why": "Mean of Terminal-Bench and FrontierCode: terminal work and patches a maintainer would merge.",
+      "parts": [
+        {
+          "metric": "terminalBench",
+          "weight": 0.5,
+          "transform": { "kind": "anchor", "lo": 0, "hi": 68.2 }
+        },
+        {
+          "metric": "frontierCode",
+          "weight": 0.5,
+          "transform": { "kind": "anchor", "lo": 0, "hi": 49.1 }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Real usage share",
+      "weight": 0.15,
+      "prior": 50,
+      "why": "What developers actually pick. Kilo's code role is left out because free models top it on price.",
+      "parts": [
+        {
+          "metric": "openrouterTokensWeekly",
+          "weight": 0.6,
+          "transform": { "kind": "percentile" }
+        },
+        { "metric": "kiloReviewShare", "weight": 0.4, "transform": { "kind": "percentile" } }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Developer sentiment",
+      "weight": 0.15,
+      "prior": 62.5,
+      "why": "What people who used the model in real sessions say, scored out of 10.",
+      "parts": [
+        { "metric": "sentiment", "weight": 1, "transform": { "kind": "scale", "factor": 10 } }
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Tool call reliability",
+      "weight": 0.1,
+      "prior": 38.2,
+      "why": "An agent that fumbles tool calls wastes the whole bucket.",
+      "parts": [
+        {
+          "metric": "toolUse",
+          "weight": 0.7,
+          "transform": { "kind": "anchor", "lo": 850, "hi": 1239 }
+        },
+        {
+          "metric": "kiloBench",
+          "weight": 0.3,
+          "transform": { "kind": "anchor", "lo": 15, "hi": 79.3 }
+        }
+      ]
+    }
+  ],
+  "confidence": { "high": 4, "med": 3 }
+}

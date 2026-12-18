@@ -1,0 +1,212 @@
+{
+  "asOf": "2026-12-17",
+  "prompt": "Reply with exactly: OK",
+  "trialsPerRoute": 3,
+  "method": "Direct streaming HTTP requests measure TTFT and total latency. CLI calls measure total wall time. Secrets are read from opencode auth at runtime and never written.",
+  "results": [
+    {
+      "name": "NVIDIA NIM",
+      "kind": "api",
+      "model": "qwen/qwen4-35b-a3b",
+      "trials": [
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1633.6,
+          "latency_ms": 1731.1,
+          "output_tokens": 14,
+          "tok_s": 143.6,
+          "text": "The user wants me to reply with exactly \"OK\". I should just do that"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1438.5,
+          "latency_ms": 1529.4,
+          "output_tokens": 14,
+          "tok_s": 153.9,
+          "text": "The user wants me to reply with exactly \"OK\". I should just do that"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1317.5,
+          "latency_ms": 1410.5,
+          "output_tokens": 14,
+          "tok_s": 150.5,
+          "text": "The user wants me to reply with exactly \"OK\". I should just do that"
+        }
+      ]
+    },
+    {
+      "name": "OpenRouter",
+      "kind": "api",
+      "model": "z-ai/glm-5.3:free",
+      "trials": [
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1873.8,
+          "latency_ms": 2602.1,
+          "output_tokens": 16,
+          "tok_s": 22.0,
+          "text": "The user has asked me to reply with exactly \"OK\". This is a simple"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1104.3,
+          "latency_ms": 1460.2,
+          "output_tokens": 16,
+          "tok_s": 45.0,
+          "text": "The user has sent a message that says \"Reply with exactly: OK\". This"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 1782.5,
+          "latency_ms": 2197.9,
+          "output_tokens": 16,
+          "tok_s": 38.5,
+          "text": "The user has sent a message that says \"Reply with exactly: OK\". This"
+        }
+      ]
+    },
+    {
+      "name": "OpenRouter",
+      "kind": "api",
+      "model": "recursive/flint-v1.1:free",
+      "trials": [
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 829.6,
+          "latency_ms": 1350.4,
+          "output_tokens": 16,
+          "tok_s": 30.7,
+          "text": "We need answer exactly OK. Need comply. User says Reply with exactly:"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 916.0,
+          "latency_ms": 1467.0,
+          "output_tokens": 16,
+          "tok_s": 29.0,
+          "text": "We need answer exactly OK. Need comply. User says Reply with exactly:"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 998.4,
+          "latency_ms": 1814.2,
+          "output_tokens": 16,
+          "tok_s": 19.6,
+          "text": "We need answer exactly OK. Need comply. User says Reply with exactly:"
+        }
+      ]
+    },
+    {
+      "name": "Kilo Gateway",
+      "kind": "api",
+      "model": "z-ai/glm-5.3:free",
+      "trials": [
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 4484.9,
+          "latency_ms": 4850.7,
+          "output_tokens": 16,
+          "tok_s": 43.7,
+          "text": "The user wants me to reply with exactly \"OK\". This is a simple instruction"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 2015.0,
+          "latency_ms": 2393.4,
+          "output_tokens": 16,
+          "tok_s": 42.3,
+          "text": "The user has sent a message that says \"Reply with exactly: OK\". This"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 2048.0,
+          "latency_ms": 2343.5,
+          "output_tokens": 16,
+          "tok_s": 54.1,
+          "text": "The user has sent a message that says \"Reply with exactly: OK\". This"
+        }
+      ]
+    },
+    {
+      "name": "Kilo Gateway",
+      "kind": "api",
+      "model": "kilo-auto/free",
+      "trials": [
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 18560.3,
+          "latency_ms": 22494.9,
+          "output_tokens": 16,
+          "tok_s": 4.1,
+          "text": "The user wants me to reply with exactly \"OK\". This is a simple request"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 23748.5,
+          "latency_ms": 28130.4,
+          "output_tokens": 16,
+          "tok_s": 3.7,
+          "text": "The user wants me to reply with exactly \"OK\". This is a simple request"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "ttft_ms": 3124.0,
+          "latency_ms": 3468.2,
+          "output_tokens": 16,
+          "tok_s": 46.5,
+          "text": "The user wants me to reply with exactly \"OK\". This is a simple request"
+        }
+      ]
+    },
+    {
+      "name": "Antigravity CLI",
+      "kind": "cli",
+      "model": "gemini-4-hydrogen-low",
+      "trials": [
+        {
+          "ok": true,
+          "status": 0,
+          "ttft_ms": null,
+          "latency_ms": 17452.1,
+          "output_tokens": null,
+          "tok_s": null,
+          "text": "OK"
+        },
+        {
+          "ok": true,
+          "status": 0,
+          "ttft_ms": null,
+          "latency_ms": 10581.0,
+          "output_tokens": null,
+          "tok_s": null,
+          "text": "OK"
+        },
+        {
+          "ok": true,
+          "status": 0,
+          "ttft_ms": null,
+          "latency_ms": 9755.6,
+          "output_tokens": null,
+          "tok_s": null,
+          "text": "OK"
+        }
+      ]
+    }
+  ]
+}

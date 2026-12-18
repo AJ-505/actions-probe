@@ -1,0 +1,1654 @@
+{
+  "version": 1,
+  "asOf": "2026-12-15",
+  "frontierReference": {
+    "name": "Claude Fable 5.2",
+    "score": 88.3
+  },
+  "models": [
+    {
+      "id": "claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "tier": "S",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1302,
+        "toolUse": 1224,
+        "webDev": 1772,
+        "terminalBench": 63.6,
+        "frontierCode": 41.9,
+        "intelligenceIndex": 54.7,
+        "kiloBench": 59.6,
+        "openrouterTokensWeekly": 11.6,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 7.8
+      },
+      "bestRole": "reviewer / planner, if the lottery picks it",
+      "notes": "User-ranked first. Effort sensitive: TB 4.0 is 70.6 max, 43.0 high, 28.8 medium. Strong review but misses subtle bugs. No durable free route: Copilot Free auto routing is unverified.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment", "terminalBench"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM 5.4",
+      "family": "glm",
+      "tier": "S",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1123,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 46.5,
+        "frontierCode": 28.2,
+        "intelligenceIndex": 42,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.7
+      },
+      "bestRole": "front-end and visual executor under a strong plan; review with care",
+      "notes": "User-ranked second. AA index 42, TB 4.1 46.5, FrontierCode 28.2. Benchmaxxing suspect: community sentiment fell to 2.7 on IADT, shrunken NotAnotherBench 5.7. Slow loops. No durable free route: CCode Free and TheGitAI Free are unpublished CLI quotas, Z.ai free API serves only GLM 4.7 Flash, and ZCode Start Plan forbids third-party routing.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/lane-34-sentiment-speed-meta.md",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "artifacts/freecode-model-calibration/lane-32-chinese-flagship.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "family": "gemini",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 0.35,
+      "metrics": {
+        "arenaCoding": 1254,
+        "toolUse": 1051,
+        "webDev": 1700,
+        "terminalBench": 55.0,
+        "frontierCode": 39.0,
+        "intelligenceIndex": 54.1,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 7.6
+      },
+      "bestRole": "last-resort fallback only",
+      "notes": "User-ranked last resort, far below Qwen3.8. Gate 0.35 drops routable to 24.7 and under every role floor, so the router will not pick it. Durable on Antigravity Free, headless and ACP allowed, but overreaches on scope.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "tier": "S",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1181,
+        "toolUse": 1148,
+        "webDev": 1681,
+        "terminalBench": 68.2,
+        "frontierCode": 25.4,
+        "intelligenceIndex": 46.6,
+        "kiloBench": null,
+        "openrouterTokensWeekly": 7.6,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.8
+      },
+      "bestRole": "executor, longest-horizon terminal work",
+      "notes": "Best free planning and hard-review intelligence, but slow: 31 to 34 tok/s and 39.3 min/task. Claim of 68.2 TB 4.1 flagged by hidden-rule audit. Use for planning and review, not fast execution.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek",
+      "tier": "S",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1118,
+        "toolUse": 1102,
+        "webDev": 1657,
+        "terminalBench": 32.3,
+        "frontierCode": 28.2,
+        "intelligenceIndex": 32.4,
+        "kiloBench": 75.3,
+        "openrouterTokensWeekly": 73.2,
+        "kiloCodeShare": 6.3,
+        "kiloReviewShare": 10.3,
+        "sentiment": 7.0
+      },
+      "bestRole": "executor, bulk edits",
+      "notes": "Best free daily executor. 1214 brings better long tasks and parallel tools; 1017 is the measured base. Fast at 209 to 245 tok/s. Weak strict review and can loop.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "family": "muse",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1142,
+        "toolUse": 1117,
+        "webDev": 1646,
+        "terminalBench": 54.0,
+        "frontierCode": 29.7,
+        "intelligenceIndex": 40.8,
+        "kiloBench": null,
+        "openrouterTokensWeekly": 7.5,
+        "kiloCodeShare": 2.1,
+        "kiloReviewShare": null,
+        "sentiment": 6.0
+      },
+      "bestRole": "fast executor",
+      "notes": "Fast first-pass helper with strong independent benchmarks, but 24.2% hallucination and dropped tool calls on long tasks. Best open-weight lane pick; still verify output.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "family": "gemini",
+      "tier": "A",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1099,
+        "toolUse": 1186,
+        "webDev": 1584,
+        "terminalBench": 18.2,
+        "frontierCode": 18.7,
+        "intelligenceIndex": 31,
+        "kiloBench": 75.3,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 4.8
+      },
+      "bestRole": "executor / reviewer",
+      "notes": "User-ranked fourth. Benchmaxxing gap: SWE-bench 80 and TB 2.1 87.6 do not transfer to TB 4.1 18.2 or TB 4.0 19.7. Missed 3 of 8 review bugs in one test. Helper and vision only.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment", "terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "grok-4.6",
+      "name": "Grok 4.6",
+      "family": "grok",
+      "tier": "low",
+      "contextTokens": 500000,
+      "gate": 0.85,
+      "metrics": {
+        "arenaCoding": 1103,
+        "toolUse": 1197,
+        "webDev": 1618,
+        "terminalBench": 17.2,
+        "frontierCode": 19.8,
+        "intelligenceIndex": 31,
+        "kiloBench": 73.0,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.0
+      },
+      "bestRole": "executor (harness only)",
+      "notes": "A-tier by user list. Old-benchmark strength and index churn overstate current terminal work. Helper and bug hunter.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment", "terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "family": "grok",
+      "tier": "A",
+      "contextTokens": 500000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1142,
+        "toolUse": 1183,
+        "webDev": 1640,
+        "terminalBench": 24.2,
+        "frontierCode": 28.9,
+        "intelligenceIndex": 35.4,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.4
+      },
+      "bestRole": "maintenance only",
+      "notes": "User-ranked third. Full gate keeps base routable above Gemini 3.8 Flash. Harness-dependent: strong in Grok Build, weak in third-party harnesses. 105k output tokens and 17.4 min/task at xhigh; weak frontend and loops. Use for orchestration and bug hunting only.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "step-5-preview",
+      "name": "Step 5 Preview",
+      "family": "step",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1067,
+        "toolUse": 987,
+        "webDev": 1576,
+        "terminalBench": 44.4,
+        "frontierCode": 25.1,
+        "intelligenceIndex": 40.4,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.8
+      },
+      "bestRole": "supervised helper",
+      "notes": "Free on NVIDIA NIM. Burns tokens and can loop unresolved; sentiment 5.8 rules out primary execution.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3",
+      "name": "GLM 5.3",
+      "family": "glm",
+      "tier": "A",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": 21.6,
+        "intelligenceIndex": 31.6,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.6
+      },
+      "bestRole": "executor or planner for complex code; review with care",
+      "notes": "Free on OpenRouter z-ai/glm-5.3:free and Kilo Gateway. 1M context, strong cache reuse in probes. Imprecise edits and false progress reports; review on long tasks.",
+      "sources": [
+        {
+          "metrics": ["frontierCode", "intelligenceIndex", "sentiment"],
+          "url": "artifacts/freecode-model-calibration/lane-32-chinese-flagship.md",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-evals/lane-a-api-rate-cache/report.md",
+          "fetched": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "family": "glm",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1061,
+        "toolUse": 965,
+        "webDev": 1612,
+        "terminalBench": 32.8,
+        "frontierCode": 17.2,
+        "intelligenceIndex": 27.7,
+        "kiloBench": null,
+        "openrouterTokensWeekly": 14.2,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.6
+      },
+      "bestRole": "executor under a strong plan",
+      "notes": "Tool-capable free executor with 1M context, but slow long sessions (62 tok/s, 36.3 min/task) and context drift after 200k. Short sessions only.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "family": "inkling",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1117,
+        "toolUse": 1123,
+        "webDev": 1639,
+        "terminalBench": 13.6,
+        "frontierCode": 25.4,
+        "intelligenceIndex": 30.7,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": 9.8,
+        "sentiment": 6.2
+      },
+      "bestRole": "cheap helper",
+      "notes": "Strong local and review model with real FrontierCode value, but 150K output tokens and 18.4 min/task. Weak shell and agent speed.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "tier": "A",
+      "contextTokens": 983000,
+      "gate": 0.94,
+      "metrics": {
+        "arenaCoding": 1105,
+        "toolUse": 1047,
+        "webDev": 1565,
+        "terminalBench": 21.2,
+        "frontierCode": 16.1,
+        "intelligenceIndex": 24.7,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.7
+      },
+      "bestRole": "supervised executor",
+      "notes": "Sentiment leader among free local-sized models. Fast live NIM route verified 2026-12-17 with 83.2% prompt-cache hit on repeated prefix. Works as executor and helper.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "qwen3.8-27b",
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "tier": "A",
+      "contextTokens": 262144,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 5.6,
+        "frontierCode": null,
+        "intelligenceIndex": 20,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.2
+      },
+      "bestRole": "executor, reviewer, or helper above Hydrogen; not a planner",
+      "notes": "User-ranked fifth, above Gemini 4 Hydrogen. Benchmaxxing gap: vendor TB 2.1 73.0 versus AA TB 4.1 5.6. Durable free route on Groq for short turns. More than 3,500 developer reports mention overthinking loops; cap reasoning effort.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 0.94,
+      "metrics": {
+        "arenaCoding": 1087,
+        "toolUse": 1102,
+        "webDev": 1581,
+        "terminalBench": 14.1,
+        "frontierCode": 17.1,
+        "intelligenceIndex": 23.1,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 2.5
+      },
+      "bestRole": "planner (weak, slow)",
+      "notes": "Legacy planner and executor. Users call it only slightly better than Flash and often slower. Do not prefer over DeepSeek V4.1 Flash.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash-Next",
+      "family": "qwen",
+      "tier": "low",
+      "contextTokens": 256000,
+      "gate": 0.94,
+      "metrics": {
+        "arenaCoding": 1064,
+        "toolUse": 866,
+        "webDev": 1625,
+        "terminalBench": 24.2,
+        "frontierCode": 27.1,
+        "intelligenceIndex": 28.5,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.8
+      },
+      "bestRole": "cheap helper",
+      "notes": "Strong local and ModelScope helper, 125B A6B, 256K context. Sometimes leaks Chinese and is slow on API hosts.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "name": "MiMo V2.6 Flash",
+      "family": "mimo",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1090,
+        "toolUse": 1051,
+        "webDev": 1636,
+        "terminalBench": 23.7,
+        "frontierCode": 21.6,
+        "intelligenceIndex": 26.8,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.0
+      },
+      "bestRole": "throwaway only",
+      "notes": "Free on OpenCode Zen. Slowest model measured at 60.9 minutes per task; sentiment 5.0.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "family": "minimax",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1090,
+        "toolUse": 1043,
+        "webDev": 1583,
+        "terminalBench": 25.8,
+        "frontierCode": 20.8,
+        "intelligenceIndex": 29.1,
+        "kiloBench": null,
+        "openrouterTokensWeekly": 4.5,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.4
+      },
+      "bestRole": "cheap helper",
+      "notes": "Benchmaxxing suspect: strong vendor agent scores and mixed real reports. 17.3 min/task. Agent helper and multimodal tasks only.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "family": "mistral",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 1050,
+        "toolUse": 1010,
+        "webDev": 1571,
+        "terminalBench": 24.7,
+        "frontierCode": 15.0,
+        "intelligenceIndex": 26.1,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.8
+      },
+      "bestRole": "EU-residency only",
+      "notes": "Vendor TB 4.0 41 versus AA 24.7. EU sovereignty and local use case; weak primary executor.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment", "terminalBench"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "hy4-flash",
+      "name": "Hy4 Flash",
+      "family": "hy",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 17.2,
+        "frontierCode": 20.0,
+        "intelligenceIndex": 24.3,
+        "kiloBench": null,
+        "openrouterTokensWeekly": 7.4,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 7.6
+      },
+      "bestRole": "below floor",
+      "notes": "Free on OpenCode Zen. Sentiment 7.6 is a family proxy; Tencent admits a long-horizon gap.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "mai-code-2.1",
+      "name": "MAI Code 2.1",
+      "family": "mai",
+      "tier": "low",
+      "contextTokens": 922000,
+      "gate": 0.8,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": 1727,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 7.8
+      },
+      "bestRole": "unproven",
+      "notes": "Copilot Free auto-selection only. Vendor claims only, with no independent benchmark data.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "family": "glm",
+      "tier": "A",
+      "contextTokens": 200000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.0
+      },
+      "bestRole": "no data",
+      "notes": "Strongest durable free API pick. Z.ai and BigModel list it at $0 with 200K context, 128K output, tools, and thinking. Light helper and fallback; instruction-following and refusals are weak. No independent AA v5 row yet.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "artifacts/freecode-model-calibration/00-synthesis.md",
+          "fetched": "2026-12-15"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "https://docs.z.ai/guides/overview/pricing",
+          "fetched": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "family": "subq",
+      "tier": "low",
+      "contextTokens": null,
+      "gate": 0.7,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Free on OpenCode Zen as a stealth alias. Identity is unknown and there is no benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "family": "claude",
+      "tier": "low",
+      "contextTokens": 200000,
+      "gate": 0.8,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Copilot Free auto-selection only. No benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "glm-4.5-flash",
+      "name": "GLM 4.5 Flash",
+      "family": "glm",
+      "tier": "low",
+      "contextTokens": 128000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Free on Z.ai. No benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "nemotron-3-nano-omni",
+      "name": "Nemotron 3 Nano Omni",
+      "family": "nemotron",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Free on OpenRouter. No benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "toolcall-scaledown",
+      "name": "Toolcall (scaledown)",
+      "family": "other",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Free on OpenRouter. No benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "name": "Gemini 3.6 Flash",
+      "family": "gemini",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "no data",
+      "notes": "Free on the Gemini API. No benchmark data.",
+      "sources": []
+    },
+    {
+      "id": "big-pickle",
+      "name": "Big Pickle",
+      "family": "opencode-stealth",
+      "tier": "low",
+      "contextTokens": null,
+      "gate": 0.7,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 6.0
+      },
+      "bestRole": "plumbing tests",
+      "notes": "OpenCode Zen stealth alias. Identity rotates and it has lobotomized days; treat as canary only.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "tidepool-alpha",
+      "name": "Tidepool Alpha",
+      "family": "opencode-stealth",
+      "tier": "low",
+      "contextTokens": null,
+      "gate": 0.7,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.5
+      },
+      "bestRole": "no data",
+      "notes": "OpenCode Zen stealth alias. Identity rotates; treat as canary only.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "iceman",
+      "name": "Iceman",
+      "family": "opencode-stealth",
+      "tier": "low",
+      "contextTokens": null,
+      "gate": 0.7,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.5
+      },
+      "bestRole": "no data",
+      "notes": "OpenCode Zen stealth alias. Identity rotates; treat as canary only.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-4.5",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude",
+      "tier": "A",
+      "contextTokens": 200000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.5
+      },
+      "bestRole": "obsolete",
+      "notes": "Legacy Claude model available through opt-in Kiro Free grey lane. Reliable small-task coder, older and slower than 2026 models.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "flint-1.1",
+      "name": "Flint 1.1",
+      "family": "other",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 0.8,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.0
+      },
+      "bestRole": "no data",
+      "notes": "Free on OpenRouter and OpenCode Zen. No benchmark data.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "devstral-2",
+      "name": "Devstral 2",
+      "family": "mistral",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 0.8,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 5.0
+      },
+      "bestRole": "autocomplete",
+      "notes": "Mistral Vibe Free plan is web and mobile only, so a CLI cannot use it.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "lfm3-1.7b",
+      "name": "LFM3 1.7B",
+      "family": "lfm",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": 6.0,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "not a coding model",
+      "notes": "Free on OpenRouter. AA Intelligence Index is 6.0.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "family": "gpt-oss",
+      "tier": "low",
+      "contextTokens": 131000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": null,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 3.8
+      },
+      "bestRole": "not a coding model",
+      "notes": "Free on Groq. Inherits 3.8 sentiment from gpt-oss-120b as a proxy.",
+      "sources": [
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gemma-4-31b",
+      "name": "Gemma 4 31B",
+      "family": "gemma",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": null,
+        "frontierCode": null,
+        "intelligenceIndex": 4.4,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "not a coding model",
+      "notes": "Free on OpenRouter. AA Intelligence Index is 4.4.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "family": "gemini",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 1.0,
+        "frontierCode": 6.0,
+        "intelligenceIndex": 11.7,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": null
+      },
+      "bestRole": "classifier",
+      "notes": "Free on the Gemini API. Fits a classifier role only.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3.5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "family": "nemotron",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 901,
+        "toolUse": 965,
+        "webDev": null,
+        "terminalBench": 0.0,
+        "frontierCode": 6.1,
+        "intelligenceIndex": 13.6,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": 27.3,
+        "kiloReviewShare": null,
+        "sentiment": 4.6
+      },
+      "bestRole": "multimodal only",
+      "notes": "Free on OpenRouter. 0% Terminal-Bench and tool use 965; multimodal only.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3.5-lightning",
+      "name": "Nemotron 3.5 Lightning",
+      "family": "nemotron",
+      "tier": "low",
+      "contextTokens": 1000000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 0.5,
+        "frontierCode": 0.0,
+        "intelligenceIndex": 5.5,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 4.8
+      },
+      "bestRole": "classifier",
+      "notes": "Free on OpenRouter. Weak on agentic work; classifier only.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "family": "gpt-oss",
+      "tier": "low",
+      "contextTokens": 131000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": null,
+        "toolUse": null,
+        "webDev": null,
+        "terminalBench": 0.0,
+        "frontierCode": 0.0,
+        "intelligenceIndex": 3.8,
+        "kiloBench": null,
+        "openrouterTokensWeekly": null,
+        "kiloCodeShare": null,
+        "kiloReviewShare": null,
+        "sentiment": 3.8
+      },
+      "bestRole": "no",
+      "notes": "Free on Groq. 131K context and atrocious with a coding agent.",
+      "sources": [
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "name": "Nemotron 3 Ultra",
+      "family": "nemotron",
+      "tier": "low",
+      "contextTokens": 262000,
+      "gate": 1.0,
+      "metrics": {
+        "arenaCoding": 890,
+        "toolUse": 853,
+        "webDev": null,
+        "terminalBench": 0.5,
+        "frontierCode": 1.1,
+        "intelligenceIndex": 11.8,
+        "kiloBench": 19.1,
+        "openrouterTokensWeekly": 4.2,
+        "kiloCodeShare": 19.8,
+        "kiloReviewShare": 6.9,
+        "sentiment": 3.8
+      },
+      "bestRole": "no",
+      "notes": "Free on OpenRouter. 19.1% KiloBench and tool use 853; avoid for agentic work.",
+      "sources": [
+        {
+          "metrics": ["arenaCoding", "toolUse", "webDev"],
+          "url": "https://arena.ai/leaderboard/agent/code",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["terminalBench", "frontierCode", "intelligenceIndex"],
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["kiloBench", "kiloCodeShare", "kiloReviewShare"],
+          "url": "https://kilo.ai/leaderboard",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["openrouterTokensWeekly"],
+          "url": "https://openrouter.ai/rankings",
+          "fetched": "2026-12-12"
+        },
+        {
+          "metrics": ["sentiment"],
+          "url": "research/10-model-sentiment.md",
+          "fetched": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

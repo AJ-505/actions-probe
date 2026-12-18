@@ -1,0 +1,14 @@
+{
+  "throws": {
+    "src/core/schema.ts": "parseJson wraps JSON.parse, which throws on bad text, and turns the throw into an Issue",
+    "src/drivers/process.ts": "process.kill can throw when a child has already exited, so the supervisor falls back to child.kill",
+    "src/state/store.ts": "opening a SQLite database can throw synchronously, so the store converts the error into a Result"
+  },
+  "ambient": {},
+  "log": {},
+  "class": {},
+  "cast": {
+    "src/core/schema.ts": "the combinators check the shape at run time and then state the inferred static type, which TypeScript cannot derive from the runtime loop",
+    "src/state/catalog.ts": "The built-in JSON catalog is bundled into the binary and checked against every schema by tests; user catalogs still parse through the schemas."
+  }
+}

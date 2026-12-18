@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "buckets": [
+    {
+      "id": "nim-rate",
+      "label": "NVIDIA NIM free API",
+      "unit": "requests",
+      "capacity": 40,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "minute"
+      },
+      "confidence": "published",
+      "evidence": "build.nvidia.com: 40 requests a minute per account. No daily cap is published and the API sends no quota headers."
+    },
+    {
+      "id": "zen-free",
+      "label": "OpenCode Zen free models",
+      "unit": "requests",
+      "capacity": 219,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "00:50"
+      },
+      "confidence": "measured",
+      "evidence": "Measured 2026-12-12: 219 requests, then provider.quota with retryAfter pointing at 00:50 UTC."
+    },
+    {
+      "id": "openrouter-free",
+      "label": "OpenRouter free models",
+      "unit": "requests",
+      "capacity": 1000,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "00:00"
+      },
+      "confidence": "measured",
+      "evidence": "OpenRouter free models require at least USD 10 lifetime spend. Below USD 10, free access is effectively unavailable or hard ratelimited (treat as 0). Eligible accounts observed 1000 free requests/day (982 remaining after 18 probes) on 2026-12-17. Free models cost 0 even when paid dollar budget is exhausted."
+    },
+    {
+      "id": "gemini-flash-free",
+      "label": "Gemini API free tier, Flash",
+      "unit": "requests",
+      "capacity": null,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "08:00"
+      },
+      "confidence": "unknown",
+      "evidence": "Google hides free limits behind sign-in. Daily reset is midnight Pacific."
+    },
+    {
+      "id": "gemini-hydrogen-free",
+      "label": "Gemini API free tier, Hydrogen",
+      "unit": "requests",
+      "capacity": 20,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "08:00"
+      },
+      "confidence": "estimated",
+      "evidence": "About 20 requests a day seen in AI Studio. Not published."
+    },
+    {
+      "id": "antigravity-week",
+      "label": "Antigravity CLI free week",
+      "unit": "percent",
+      "capacity": 100,
+      "unitsPerRequest": 0.32,
+      "window": {
+        "kind": "weekly",
+        "resetUtc": "00:00",
+        "weekday": 1
+      },
+      "confidence": "estimated",
+      "evidence": "agy usage --json reports percent used. Issue #1890 shows a weekly and a 5 hour quota."
+    },
+    {
+      "id": "copilot-free-month",
+      "label": "GitHub Copilot Free chat",
+      "unit": "requests",
+      "capacity": 50,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "monthly"
+      },
+      "confidence": "published",
+      "evidence": "github.com/features/copilot/plans: 50 chat requests a month on Free."
+    },
+    {
+      "id": "grok-build-week",
+      "label": "Grok Build free",
+      "unit": "requests",
+      "capacity": null,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "weekly",
+        "resetUtc": "00:00",
+        "weekday": 1
+      },
+      "confidence": "unknown",
+      "evidence": "Free tier serves Grok 4.7. Size not published."
+    },
+    {
+      "id": "groq-free",
+      "label": "Groq free plan, Qwen3.8 27B",
+      "unit": "requests",
+      "capacity": 100,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "00:00"
+      },
+      "confidence": "published",
+      "evidence": "console.groq.com/docs/rate-limits read 2026-12-15: qwen/qwen3.8-27b free plan is 10 RPM, 100 RPD, 8K TPM, 200K TPD."
+    },
+    {
+      "id": "groq-rate",
+      "label": "Groq free plan, per-minute limit",
+      "unit": "requests",
+      "capacity": 10,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "minute"
+      },
+      "confidence": "published",
+      "evidence": "console.groq.com/docs/rate-limits read 2026-12-15: 10 requests per minute per model on the free plan."
+    },
+    {
+      "id": "glm-5.4-pending",
+      "label": "GLM 5.4 pending free route",
+      "unit": "requests",
+      "capacity": null,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "00:00"
+      },
+      "confidence": "unknown",
+      "evidence": "No durable free API or CLI route as of 2026-12-15. CCode Free and TheGitAI Free use unpublished CLI quotas. Z.ai free API serves only GLM 4.7 Flash. ZCode Start Plan forbids third-party routing."
+    },
+    {
+      "id": "kilo-free-hour",
+      "label": "Kilo Gateway anonymous free models",
+      "unit": "requests",
+      "capacity": 200,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "rolling",
+        "hours": 1
+      },
+      "confidence": "published",
+      "evidence": "Kilo Gateway anonymous free pool: 200 requests per hour per IP, keyless. Rotating free roster observed 2026-12-17."
+    },
+    {
+      "id": "zai-free",
+      "label": "Z.ai Global free Flash models",
+      "unit": "requests",
+      "capacity": null,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "daily",
+        "resetUtc": "00:00"
+      },
+      "confidence": "unknown",
+      "evidence": "Z.ai lists glm-4.7-flash and glm-4.6v-flash at $0 input/output/cache with no published token cap or rate window."
+    },
+    {
+      "id": "kiro-free-month",
+      "label": "Kiro Free monthly credits",
+      "unit": "requests",
+      "capacity": 500,
+      "unitsPerRequest": 1,
+      "window": {
+        "kind": "monthly"
+      },
+      "confidence": "estimated",
+      "evidence": "Kiro Free: 50 credits per month, no rollover. One short Sonnet 4.5 turn cost about 0.1005 credits on 2026-12-17; 500 requests is a conservative approximate cap. Grey opt-in lane."
+    }
+  ],
+  "lanes": [
+    {
+      "id": "nim-kimi",
+      "label": "NVIDIA NIM, Kimi K3.1 Pro",
+      "model": "kimi-k3.1-pro",
+      "provider": "nvidia",
+      "driver": {
+        "kind": "opencode",
+        "model": "nvidia/moonshotai/kimi-k3.1-pro"
+      },
+      "roles": ["plan", "execute", "review"],
+      "speed": 0.1,
+      "buckets": ["nim-rate"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Best free executor. Slow: about 18 s for a short reply. Weak at maintainer-quality patches, so always review."
+    },
+    {
+      "id": "zen-deepseek",
+      "label": "OpenCode Zen, DeepSeek V4.1 Flash",
+      "model": "deepseek-v4.1-flash",
+      "provider": "opencode-zen",
+      "driver": {
+        "kind": "opencode",
+        "model": "opencode/deepseek-v4.1-flash-free"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.8,
+      "buckets": ["zen-free"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": false,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "No account needed. Shares the Zen free bucket with Muse Ember."
+    },
+    {
+      "id": "zen-muse",
+      "label": "OpenCode Zen, Muse Ember 1.1",
+      "model": "muse-ember-1.1",
+      "provider": "opencode-zen",
+      "driver": {
+        "kind": "opencode",
+        "model": "opencode/muse-ember-1.1-free"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 1.0,
+      "buckets": ["zen-free"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": false,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Fast executor on the same Zen bucket."
+    },
+    {
+      "id": "gemini-flash",
+      "label": "Gemini API, Gemini 3.8 Flash",
+      "model": "gemini-3.8-flash",
+      "provider": "google",
+      "driver": {
+        "kind": "opencode",
+        "model": "google/gemini-3.8-flash"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.8,
+      "buckets": ["gemini-flash-free"],
+      "terms": {
+        "trainsOnPrompts": true,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Free tier trains on prompts. Best cross-family reviewer for Kimi and DeepSeek."
+    },
+    {
+      "id": "gemini-hydrogen",
+      "label": "Gemini API, Gemini 4 Hydrogen",
+      "model": "gemini-4-hydrogen",
+      "provider": "google",
+      "driver": {
+        "kind": "opencode",
+        "model": "google/gemini-4-hydrogen"
+      },
+      "roles": ["plan", "review"],
+      "speed": 0.8,
+      "buckets": ["gemini-hydrogen-free"],
+      "terms": {
+        "trainsOnPrompts": true,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Tiny daily cap, so the router keeps it for planning."
+    },
+    {
+      "id": "antigravity-hydrogen",
+      "label": "Antigravity CLI, Gemini 4 Hydrogen",
+      "model": "gemini-4-hydrogen",
+      "provider": "antigravity",
+      "driver": {
+        "kind": "agy",
+        "model": "gemini-4-hydrogen-low"
+      },
+      "roles": ["plan", "execute"],
+      "speed": 0.85,
+      "buckets": ["antigravity-week"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Weekly bucket, priced so it lasts to reset. Uses verified gemini-4-hydrogen-low variant. freecode drives agy itself and never reads its token."
+    },
+    {
+      "id": "grok-build",
+      "label": "Grok Build, Grok 4.7",
+      "model": "grok-4.7",
+      "provider": "grok",
+      "driver": {
+        "kind": "acp",
+        "command": "grok",
+        "args": ["agent", "stdio"]
+      },
+      "roles": ["execute"],
+      "speed": 0.75,
+      "buckets": ["grok-build-week"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Weak sentiment (5.4). Supervised work only."
+    },
+    {
+      "id": "copilot-free",
+      "label": "GitHub Copilot Free, auto model",
+      "model": "claude-sonnet-5.5",
+      "provider": "github-copilot",
+      "driver": {
+        "kind": "acp",
+        "command": "copilot",
+        "args": ["--acp", "--stdio"]
+      },
+      "roles": ["plan", "execute", "review", "helper"],
+      "speed": 0.5,
+      "buckets": ["copilot-free-month"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Auto model may be Claude Sonnet 5.5. 50 chats/month on Free; shared bucket price keeps it as fallback. ACP startup can take 6+ s."
+    },
+    {
+      "id": "groq-qwen",
+      "label": "Groq, Qwen3.8 27B",
+      "model": "qwen3.8-27b",
+      "provider": "groq",
+      "driver": {
+        "kind": "opencode",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.9,
+      "buckets": ["groq-free", "groq-rate"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Free Groq plan: 10 RPM and 100 RPD for qwen/qwen3.8-27b, 8K TPM and 200K TPD. Fast short turns; cap reasoning effort."
+    },
+    {
+      "id": "glm-5.4",
+      "label": "GLM 5.4 (pending free route)",
+      "model": "glm-5.4",
+      "provider": "pending",
+      "driver": {
+        "kind": "opencode",
+        "model": "pending/glm-5.4"
+      },
+      "roles": ["plan", "execute", "review"],
+      "speed": 0.55,
+      "buckets": ["glm-5.4-pending"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": false,
+      "notes": "Disabled scaffold. No durable free route as of 2026-12-15: CCode Free and TheGitAI Free use unpublished CLI quotas, Z.ai free API serves only GLM 4.7 Flash, and ZCode Start Plan forbids third-party routing. Do not enable without a verified free route; the pending provider cannot spend paid credits."
+    },
+    {
+      "id": "openrouter-glm53",
+      "label": "OpenRouter, GLM 5.3 free",
+      "model": "glm-5.3",
+      "provider": "openrouter",
+      "driver": {
+        "kind": "opencode",
+        "model": "openrouter/z-ai/glm-5.3:free"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.55,
+      "buckets": ["openrouter-free"],
+      "terms": {
+        "trainsOnPrompts": true,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Requires at least USD 10 lifetime OpenRouter spend; below USD 10 treat free access as effectively 0. GLM 5.3 free verified on eligible account, 99.3% cache hit, upstream shared-pool can return 429. Prompts may be logged or trained on."
+    },
+    {
+      "id": "kilo-glm53",
+      "label": "Kilo Gateway, GLM 5.3 free",
+      "model": "glm-5.3",
+      "provider": "kilo",
+      "driver": {
+        "kind": "opencode",
+        "model": "kilo/z-ai/glm-5.3:free"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.55,
+      "buckets": ["kilo-free-hour"],
+      "terms": {
+        "trainsOnPrompts": true,
+        "needsAccount": false,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Keyless Kilo Gateway free model. 200 requests/hour per IP. Prompts may be logged or used by upstream providers."
+    },
+    {
+      "id": "nim-qwen4",
+      "label": "NVIDIA NIM, Qwen4 35B A3B",
+      "model": "qwen4-35b-a3b",
+      "provider": "nvidia",
+      "driver": {
+        "kind": "opencode",
+        "model": "nvidia/qwen/qwen4-35b-a3b"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.7,
+      "buckets": ["nim-rate"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Live verified 2026-12-17. Fast (about 2 s), 83.2% prompt-cache hit on repeated prefix. NIM shares 40 RPM across all lanes."
+    },
+    {
+      "id": "zai-glm47flash",
+      "label": "Z.ai Global, GLM 4.7 Flash free",
+      "model": "glm-4.7-flash",
+      "provider": "zai",
+      "driver": {
+        "kind": "opencode",
+        "model": "zai/glm-4.7-flash"
+      },
+      "roles": ["execute", "review", "helper"],
+      "speed": 0.6,
+      "buckets": ["zai-free"],
+      "terms": {
+        "trainsOnPrompts": false,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": false
+      },
+      "enabled": true,
+      "notes": "Durable free API route: glm-4.7-flash priced $0 input/output/cache. Needs a Z.ai standard API key; never use a Coding Plan key."
+    },
+    {
+      "id": "kiro-sonnet45",
+      "label": "Kiro Free, Claude Sonnet 4.5 (grey opt-in)",
+      "model": "claude-sonnet-4.5",
+      "provider": "kiro",
+      "driver": {
+        "kind": "acp",
+        "command": "kiro-cli",
+        "args": ["acp", "--model", "claude-sonnet-4.5"]
+      },
+      "roles": ["plan", "execute", "review", "helper"],
+      "speed": 0.6,
+      "buckets": ["kiro-free-month"],
+      "terms": {
+        "trainsOnPrompts": true,
+        "needsAccount": true,
+        "needsPhone": false,
+        "grey": true
+      },
+      "enabled": true,
+      "notes": "Opt-in grey lane: freecode default allowGrey false blocks it. Third-party automation conflicts with Kiro terms and free content may train. Use only if you accept the terms risk."
+    }
+  ]
+}
