@@ -44,6 +44,10 @@ const ZAI_BASE_URL = 'https://api.z.ai/api/paas/v4';
 const OPENAI_COMPATIBLE_NPM = '@ai-sdk/openai-compatible';
 
 export const opencodeConfigPath = (env: Readonly<Record<string, string | undefined>>): string => {
+  if (env.OPENCODE_CONFIG !== undefined && env.OPENCODE_CONFIG !== '') return env.OPENCODE_CONFIG;
+  if (env.OPENCODE_CONFIG_DIR !== undefined && env.OPENCODE_CONFIG_DIR !== '') {
+    return join(env.OPENCODE_CONFIG_DIR, 'opencode.json');
+  }
   const home = env.HOME ?? homedir();
   const config = env.XDG_CONFIG_HOME ?? join(home, '.config');
   return join(config, 'opencode', 'opencode.json');

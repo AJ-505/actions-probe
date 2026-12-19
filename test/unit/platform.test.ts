@@ -144,6 +144,24 @@ test('opencodeConfigPath keeps the XDG-style config directory OpenCode itself us
   );
 });
 
+test('opencodeConfigPath honours the OpenCode config overrides', () => {
+  const home = join(root, 'opencode-override-home');
+  const directory = join(root, 'opencode-override-dir');
+  assert.equal(
+    opencodeConfigPath({ HOME: home, OPENCODE_CONFIG_DIR: directory }),
+    join(directory, 'opencode.json'),
+  );
+  const file = join(root, 'custom-opencode.json');
+  assert.equal(
+    opencodeConfigPath({ HOME: home, OPENCODE_CONFIG_DIR: directory, OPENCODE_CONFIG: file }),
+    file,
+  );
+  assert.equal(
+    opencodeConfigPath({ HOME: home, OPENCODE_CONFIG_DIR: '', XDG_CONFIG_HOME: join(root, 'x') }),
+    join(root, 'x', 'opencode', 'opencode.json'),
+  );
+});
+
 test('resolveCommand honours Windows suffixes and case-insensitive PATH', () => {
   const home = join(root, 'win-command-home');
   const bin = join(root, 'win-command-bin');

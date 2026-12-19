@@ -77,6 +77,7 @@ freecode setup nim
 - freecode adds a `provider.nvidia` block to `~/.config/opencode/opencode.json` when it is missing. It keeps all existing fields, providers, options, and models.
 - Models added when missing: Kimi K3.1 Pro, GLM 5.3 Flash, and MiniMax M3.1 Flash.
 - Backup of an existing config: `~/.config/opencode/opencode.json.bak-freecode`.
+- For every provider, when `OPENCODE_CONFIG_DIR` is set, freecode writes to `$OPENCODE_CONFIG_DIR/opencode.json`. When `OPENCODE_CONFIG` is set, it writes to that file.
 - Lanes enabled: `nim-kimi`.
 
 #### OpenRouter
